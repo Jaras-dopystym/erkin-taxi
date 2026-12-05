@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ru" data-lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-ru="Erkin Taxi" data-kk="Erkin Taxi">Erkin Taxi</title>
+<meta name="description" content="Erkin Taxi — такси в посёлках рядом с Жибек жолы. Скажите адрес голосом — таксист примет заказ.">
+<meta name="theme-color" content="#2FA874">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&family=Unbounded:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>try{var l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('erkin_lang')||((navigator.language||'').toLowerCase().indexOf('kk')===0?'kk':'ru');document.documentElement.dataset.lang=l==='kk'?'kk':'ru'}catch(e){}</script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="logo.svg" alt="" width="36" height="36">Erkin Taxi</a>
+    <nav class="nav" aria-label="Меню"><a href="privacy.html"><span lang="ru">Конфиденциальность</span><span lang="kk">Құпиялылық</span></a><a href="terms.html"><span lang="ru">Соглашение</span><span lang="kk">Келісім</span></a><a href="support.html"><span lang="ru">Поддержка</span><span lang="kk">Қолдау</span></a></nav>
+    <div class="lang" role="group" aria-label="Язык / Тіл">
+      <button type="button" data-set="ru" aria-pressed="true">RU</button>
+      <button type="button" data-set="kk" aria-pressed="false">ҚАЗ</button>
+    </div>
+  </div>
+</header>
+<main>
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <div class="where"><i></i><span lang="ru">Посёлки рядом с Жибек жолы</span><span lang="kk">Жібек жолы маңындағы ауылдар</span></div>
+      <h1><span lang="ru">Такси в посёлке —<br><span class="say">просто скажите куда</span></span><span lang="kk">Ауылда такси —<br><span class="say">қайда екенін айтыңыз</span></span></h1>
+      <p class="lead"><span lang="ru">Нажмите на микрофон и скажите адрес. Таксист из вашего посёлка примет заказ, напишет, через сколько минут будет, и позвонит, когда подъедет.</span><span lang="kk">Микрофонды басып, мекенжайды айтыңыз. Ауылыңыздағы таксист тапсырысты қабылдап, неше минутта келетінін жазады және жеткенде қоңырау шалады.</span></p>
+      <div class="stores">
+  <a class="store" data-store="play" href="#" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34A853" d="M3.6 2.2 13.4 12l-9.8 9.8c-.4-.2-.6-.6-.6-1.1V3.3c0-.5.2-.9.6-1.1z"/><path fill="#FBBC04" d="m16.8 15.4-3.4-3.4 3.4-3.4 3.9 2.2c1 .6 1 1.8 0 2.4z"/><path fill="#4285F4" d="M13.4 12 3.6 21.8c.3.2.8.2 1.2 0l12-6.4z"/><path fill="#EA4335" d="M13.4 12 16.8 8.6l-12-6.4c-.4-.2-.9-.2-1.2 0z"/></svg><span><small lang="ru">Скачать в</small><small lang="kk">Жүктеу</small><b>Google Play</b></span></a>
+  <a class="store" data-store="ios" href="#" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.8-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.6-1-2.6-4.1zM13.9 5c.7-.9 1.2-2 1.1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.1.1 2.3-.6 3-1.5z"/></svg><span><small lang="ru">Скачать в</small><small lang="kk">Жүктеу</small><b>App Store</b></span></a>
+</div>
+    </div>
+    <div class="phone" aria-hidden="true">
+      <div class="screen">
+        <span class="chip"><span lang="ru">Свободно: 3 · ближайший 600 м</span><span lang="kk">Бос: 3 · жақыны 600 м</span></span>
+        <h3><span lang="ru">Куда поедем?</span><span lang="kk">Қайда барамыз?</span></h3>
+        <p class="hint"><span lang="ru">Нажмите и скажите адрес</span><span lang="kk">Басып, мекенжайды айтыңыз</span></p>
+        <div class="mic"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M12 15a3.5 3.5 0 0 0 3.5-3.5v-6a3.5 3.5 0 1 0-7 0v6A3.5 3.5 0 0 0 12 15zm6-3.5a1 1 0 1 0-2 0 4 4 0 0 1-8 0 1 1 0 1 0-2 0 6 6 0 0 0 5 5.9V20H8.5a1 1 0 1 0 0 2h7a1 1 0 1 0 0-2H13v-2.6a6 6 0 0 0 5-5.9z"/></svg></div>
+        <span class="alt"><span lang="ru">Написать текстом</span><span lang="kk">Мәтінмен жазу</span></span>
+        <span class="disp"><svg viewBox="0 0 24 24"><path fill="#148A56" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span lang="ru">Позвонить диспетчеру</span><span lang="kk">Диспетчерге қоңырау</span></span>
+      </div>
+    </div>
+  </div>
+  <div class="steppe" aria-hidden="true">
+<svg viewBox="0 0 1440 260" preserveAspectRatio="xMidYMax slice">
+  <circle cx="1330" cy="78" r="40" fill="#FFC24B" opacity=".9"/>
+  <path d="M0 150 C 180 90, 330 110, 470 140 S 780 80, 960 120 S 1260 90, 1440 130 V260 H0Z" fill="#C4ECD3"/>
+  <path d="M0 185 C 200 140, 380 170, 560 175 S 900 130, 1100 165 S 1330 150, 1440 160 V260 H0Z" fill="#86D4A5"/>
+  <path d="M0 215 C 240 190, 520 205, 760 200 S 1200 185, 1440 200 V260 H0Z" fill="#46B47A"/>
+  <path d="M0 238 C 300 228, 700 232, 1000 230 S 1300 228, 1440 232 V260 H0Z" fill="#1C8159"/>
+  <path d="M0 236 C 300 226, 700 230, 1000 228 S 1300 226, 1440 230" stroke="#FFF" stroke-width="2" stroke-dasharray="18 16" fill="none" opacity=".55"/>
+  <g fill="#F3F8F5" opacity=".9">
+    <path d="M210 176h26v-14l13-9 13 9v14h-4v-10h-8v10z"/>
+    <path d="M300 172h18v-10l9-6 9 6v10z"/>
+    <path d="M1290 168h22v-12l11-8 11 8v12z"/>
+  </g>
+  <g class="taxi-run">
+    <g transform="translate(640 196)">
+      <rect x="0" y="14" width="78" height="20" rx="7" fill="#FFC24B"/>
+      <path d="M14 14 L24 0 H54 L66 14Z" fill="#FFC24B"/>
+      <path d="M20 13 L27 4 H39 V13Z M43 13 V4 H52 L60 13Z" fill="#16212E" opacity=".85"/>
+      <rect x="32" y="-6" width="16" height="7" rx="2" fill="#16212E"/>
+      <circle cx="18" cy="35" r="7.5" fill="#16212E"/><circle cx="18" cy="35" r="3" fill="#C4ECD3"/>
+      <circle cx="62" cy="35" r="7.5" fill="#16212E"/><circle cx="62" cy="35" r="3" fill="#C4ECD3"/>
+      <rect x="72" y="18" width="6" height="5" rx="2" fill="#fff"/>
+    </g>
+  </g>
+</svg>
+</div>
+</div>
+
+<section id="how">
+  <div class="wrap">
+    <h2 class="h2"><span lang="ru">Как вызвать такси</span><span lang="kk">Таксиді қалай шақыруға болады</span></h2>
+    <p class="sub"><span lang="ru">Без карт, адресов и регистрации водителей в городе. Как будто звоните знакомому таксисту, только быстрее.</span><span lang="kk">Карта да, қалалық сервис те керек емес. Таныс таксиге қоңырау шалғандай, тек тезірек.</span></p>
+    <div class="steps">
+      <article class="step">
+        <h3><span lang="ru">Скажите, куда ехать</span><span lang="kk">Қайда бару керегін айтыңыз</span></h3>
+        <p><span lang="ru">Голосом или текстом — как удобнее. Можно отправить свою геопозицию.</span><span lang="kk">Дауыспен немесе мәтінмен — қалай ыңғайлы. Геоорныңызды да жіберуге болады.</span></p>
+        <div class="bubble"><span class="wave"><span style="height:6px"></span><span style="height:12px"></span><span style="height:18px"></span><span style="height:9px"></span><span style="height:20px"></span><span style="height:14px"></span><span style="height:8px"></span><span style="height:16px"></span><span style="height:22px"></span><span style="height:10px"></span><span style="height:6px"></span><span style="height:14px"></span><span style="height:18px"></span><span style="height:8px"></span></span><span>0:04</span></div>
+      </article>
+      <article class="step">
+        <h3><span lang="ru">Таксист примет заказ</span><span lang="kk">Таксист тапсырысты қабылдайды</span></h3>
+        <p><span lang="ru">Он сразу напишет, через сколько минут будет. Другие таксисты этот заказ уже не возьмут.</span><span lang="kk">Ол неше минутта келетінін бірден жазады. Басқа таксистер бұл тапсырысты енді ала алмайды.</span></p>
+        <div class="eta"><span>3</span><span class="on">5 <span lang="ru">мин</span><span lang="kk">мин</span></span><span>10</span></div>
+      </article>
+      <article class="step">
+        <h3><span lang="ru">Встречайте машину</span><span lang="kk">Көлікті қарсы алыңыз</span></h3>
+        <p><span lang="ru">В приложении видно имя таксиста, машину и госномер. Позвонить можно одной кнопкой.</span><span lang="kk">Қосымшада таксистің аты, көлігі мен мемлекеттік нөмірі көрінеді. Бір батырмамен қоңырау шалуға болады.</span></p>
+        <span class="plate"><i>KZ</i><b>777 ABC 13</b></span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="villages">
+  <div class="wrap">
+    <h2 class="h2"><span lang="ru">Где работает</span><span lang="kk">Қай жерде жұмыс істейді</span></h2>
+    <p class="sub"><span lang="ru">Начинаем с посёлков вокруг Жибек жолы. Не нашли свой — напишите нам, добавим.</span><span lang="kk">Жібек жолы маңындағы ауылдардан бастаймыз. Өз ауылыңызды таппадыңыз ба — жазыңыз, қосамыз.</span></p>
+    <div class="vgrid"><span lang="ru">Жибек жолы</span><span lang="kk">Жібек жолы</span><span lang="ru">Таможня</span><span lang="kk">Кеден</span><span lang="ru">Зортобе</span><span lang="kk">Зортөбе</span><span lang="ru">Саркырама</span><span lang="kk">Сарқырама</span><span lang="ru">Жанакурылыс</span><span lang="kk">Жаңақұрылыс</span><span lang="ru">Карабау</span><span lang="kk">Қарабау</span><span lang="ru">Жанатурмыс</span><span lang="kk">Жаңатұрмыс</span><span lang="ru">Жемисти</span><span lang="kk">Жемісті</span><span lang="ru">Сарыагаш</span><span lang="kk">Сарыағаш</span><span lang="ru">Коктерек</span><span lang="kk">Көктерек</span><span lang="ru">Кабланбек</span><span lang="kk">Қабланбек</span><span lang="ru">Кызылжар</span><span lang="kk">Қызылжар</span><span lang="ru">Куркелес</span><span lang="kk">Құркелес</span><span lang="ru">Дарбаза</span><span lang="kk">Дарбаза</span><span lang="ru">Алимтау</span><span lang="kk">Әлімтау</span></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="roles">
+      <article class="role">
+        <h3><span lang="ru">Таксистам</span><span lang="kk">Таксистерге</span></h3>
+        <p><span lang="ru">Выйдите «На линию», и клиенты вашего посёлка увидят, что вы свободны.</span><span lang="kk">«Желіге» шығыңыз — ауылыңыздың клиенттері сіздің бос екеніңізді көреді.</span></p>
+        <ul>
+          <li><span lang="ru">Заказы приходят сразу, без звонков диспетчеру</span><span lang="kk">Тапсырыстар диспетчерсіз бірден келеді</span></li>
+          <li><span lang="ru">Нажали «Принять» — заказ только ваш</span><span lang="kk">«Қабылдау» бастыңыз — тапсырыс тек сіздікі</span></li>
+          <li><span lang="ru">Статистика поездок за день, неделю, месяц</span><span lang="kk">Күндік, апталық, айлық сапар статистикасы</span></li>
+        </ul>
+      </article>
+      <article class="role dark">
+        <h3><span lang="ru">Диспетчерам и таксопаркам</span><span lang="kk">Диспетчерлер мен таксопарктерге</span></h3>
+        <p><span lang="ru">Общий чат таксопарка: заказы, голосовые, фото и геопозиция в одном месте.</span><span lang="kk">Таксопарктің ортақ чаты: тапсырыстар, дауыстық хабарлар, фото мен геоорын бір жерде.</span></p>
+        <ul>
+          <li><span lang="ru">Заказ по телефону — в приложение за секунды</span><span lang="kk">Телефонмен келген тапсырыс — бірнеше секундта қосымшада</span></li>
+          <li><span lang="ru">Назначайте заказ любому таксисту</span><span lang="kk">Тапсырысты кез келген таксистке тағайындаңыз</span></li>
+          <li><span lang="ru">Видно, какой заказ ждёт слишком долго</span><span lang="kk">Қай тапсырыс тым ұзақ күтіп тұрғаны көрінеді</span></li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="get">
+      <div>
+        <h2 class="h2"><span lang="ru">Бесплатно. На русском и казахском.</span><span lang="kk">Тегін. Қазақ және орыс тілінде.</span></h2>
+        <p><span lang="ru">Без рекламы. Оплата за поездку — напрямую таксисту.</span><span lang="kk">Жарнамасыз. Сапар ақысы — тікелей таксистке.</span></p>
+      </div>
+      <div class="stores">
+  <a class="store" data-store="play" href="#" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34A853" d="M3.6 2.2 13.4 12l-9.8 9.8c-.4-.2-.6-.6-.6-1.1V3.3c0-.5.2-.9.6-1.1z"/><path fill="#FBBC04" d="m16.8 15.4-3.4-3.4 3.4-3.4 3.9 2.2c1 .6 1 1.8 0 2.4z"/><path fill="#4285F4" d="M13.4 12 3.6 21.8c.3.2.8.2 1.2 0l12-6.4z"/><path fill="#EA4335" d="M13.4 12 16.8 8.6l-12-6.4c-.4-.2-.9-.2-1.2 0z"/></svg><span><small lang="ru">Скачать в</small><small lang="kk">Жүктеу</small><b>Google Play</b></span></a>
+  <a class="store" data-store="ios" href="#" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.8-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.6-1-2.6-4.1zM13.9 5c.7-.9 1.2-2 1.1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.1.1 2.3-.6 3-1.5z"/></svg><span><small lang="ru">Скачать в</small><small lang="kk">Жүктеу</small><b>App Store</b></span></a>
+</div>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="logo.svg" alt="" width="36" height="36">Erkin Taxi</a>
+    <nav aria-label="Документы"><a href="index.html"><span lang="ru">Главная</span><span lang="kk">Басты бет</span></a><a href="privacy.html"><span lang="ru">Конфиденциальность</span><span lang="kk">Құпиялылық</span></a><a href="terms.html"><span lang="ru">Соглашение</span><span lang="kk">Келісім</span></a><a href="support.html"><span lang="ru">Поддержка</span><span lang="kk">Қолдау</span></a><a href="delete-account.html"><span lang="ru">Удаление аккаунта</span><span lang="kk">Аккаунтты жою</span></a></nav>
+    <div class="copy">© <span id="year">2026</span> Erkin Taxi · taxiapp.support@gmail.com · <span lang="ru">Сделано в Казахстане</span><span lang="kk">Қазақстанда жасалған</span></div>
+  </div>
+</footer>
+<script src="site.js"></script>
+</body>
+</html>
