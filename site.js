@@ -2,7 +2,7 @@
 // Ссылка на Google Play уже правильная.
 // App Store: впиши Apple ID приложения (App Store Connect → Информация о приложении → Apple ID)
 const PLAY_URL = 'https://play.google.com/store/apps/details?id=com.dopustim.taxiapp';
-const APP_STORE_ID = ''; // например '6741234567'
+const APP_STORE_ID = '6830261844';
 
 // ─── Язык: ?lang=kk в адресе → сохранённый выбор → язык телефона ───
 (function () {
